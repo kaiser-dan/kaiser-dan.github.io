@@ -1,0 +1,68 @@
+# --- Preprints ---
+tang_emergent_2026:
+  title: "Emergent contagion complexity: Disentangling mechanistic complexity from correlated heterogeneity"
+  authors:
+    - Katerina Tang
+    - Daniel Kaiser
+    - Will Thompson
+    - Jean-Gabriel Young
+    - Laurent Hébert-Dufresne
+    - Nicholas W. Landry
+  year: 2026
+  preprint: https://arxiv.org/abs/2607.25139
+
+# --- Published (reverse chronological) ---
+yeung_ranking_2025:
+  title: "Efficient inference of rankings from multibody comparisons"
+  authors:
+    - Jack Yeung
+    - Daniel Kaiser
+    - Filippo Radicchi
+  year: 2025
+  venue: Physical Review E
+  code: https://github.com/jackyeung99/proj_higher-order-ranking
+  published_url: https://doi.org/10.1103/64h7-z39p
+  pdf: /assets/docs/publications/yeung_rankings_2025.pdf
+
+kritschgau_communities_2024:
+  title: "Community detection in hypergraphs via mutual information maximization"
+  authors:
+    - Juergen
+    - Daniel Kaiser
+    - Oliver
+    - Ilya
+    - Jessalyn
+    - Thomas
+    - Fangfei
+    - Sepideh
+    - Phil
+    - Bill
+  year: 2024
+  venue: Scientific reports
+  published_url: https://doi.org/10.1038/s41598-024-55934-5
+  pdf: /assets/docs/publications/kritschgau_communities_2024.pdf
+
+kaiser_mrp_embeddings_2024:
+  title: "Reconstruction of multiplex networks via graph embeddings"
+  authors:
+    - Daniel Kaiser
+    - Siddharth Patwardhan
+    - Minsuk Kim
+    - Filippo Radicchi
+  year: 2024
+  venue: Physical Review E
+  code: https://github.com/kaiser-dan/proj_naive-embedded-reconstruction
+  published_url: https://doi.org/10.1103/PhysRevE.109.024313
+  pdf: /assets/docs/publications/kaiser_mrp_embeddings_2024.pdf
+
+kaiser_mrp_2023:
+  title: "Reconstruction of multiplex networks via graph embeddings"
+  authors:
+    - Daniel Kaiser
+    - Siddharth Patwardhan
+    - Filippo Radicchi
+  year: 2023
+  venue: Physical Review E
+  code: https://github.com/kaiser-dan/parametric-dyadic-multiplex-reconstruction
+  published_url: https://doi.org/10.1103/PhysRevE.107.024309
+  pdf: /assets/docs/publications/kaiser_mrp_2023.pdf

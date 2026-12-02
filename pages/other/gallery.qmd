@@ -1,0 +1,14 @@
+---
+title: "Picture gallery of my cats"
+---
+
+::: {.callout-warning title="Under construction"}
+
+I am working on designing a beautiful gallery for my two amazing cats, Salem and Ghost!
+Please be patient while this page is constructed.
+Here is a photo of the two of them being cuties to wet your appetite!
+
+![](/assets/images/kitties.jpg)
+
+:::
+

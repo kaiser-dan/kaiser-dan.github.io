@@ -1,0 +1,19 @@
+---
+title: "Software"
+echo: false
+jupyter: python3
+section-divs: false
+---
+
+```{python}
+#| label: "software"
+#| id: "software"
+#| output: asis
+import os
+import sys
+sys.path.append(os.path.join(os.getcwd(), "..", "utils"))
+
+from utilities import *
+
+load_software_data("../software.yaml")
+```

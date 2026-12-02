@@ -1,0 +1,64 @@
+---
+title: "Publications"
+echo: false
+jupyter: python3
+section-divs: false
+keep-md: true
+---
+
+```{python}
+import os
+import sys
+sys.path.append(os.path.join(os.getcwd(), "..", "..", "utils"))
+
+from utilities import *
+pub_strs = load_publication_data("../../publications.yaml")
+```
+
+Here you can find a complete list of my publications, sorted in descending order by publication year. For a grouping by research topic, see my ["Projects"](./projects.qmd) page.
+
+*My list of publications is also on [Google Scholar](https://scholar.google.com/citations?user=JllmzbkAAAAJ).*
+
+## Published
+
+If the article is not open access, then I have only linked the preprint pdf here. The preprints are updated with revisions, however, so the only thing you are missing is the journal page formatting!
+
+```{python}
+#| label: "published"
+#| id: "published"
+#| output: asis
+for year in sorted(pub_strs["pubs"], reverse=True):
+    display(HTML(
+        "<ul class='list-group list-group-flush'>" + '\n'.join(pub_strs["pubs"][year]) + "</ul>"
+    ))
+```
+
+
+## Preprints
+
+```{python}
+
+if len(pub_strs["preprints"]) == 0:
+    display(HTML(
+        "Currently no unpublished work."
+    ))
+#| label: "preprint"
+#| id: "preprint"
+#| output: asis
+for year in sorted(pub_strs["preprints"], reverse=True):
+    display(HTML(
+        "<ul class='list-group list-group-flush'>" + '\n'.join(pub_strs["preprints"][year]) + "</ul>"
+    ))
+```
+
+<!-- ## Theses
+
+```{python}
+#| label: "theses"
+#| id: "theses"
+#| output: asis
+for year in sorted(pub_strs["theses"], reverse=True):
+    display(HTML(
+        "<ul class='list-group list-group-flush'>" + '\n'.join(pub_strs["theses"][year]) + "</ul>"
+    ))
+``` -->

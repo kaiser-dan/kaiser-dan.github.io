@@ -1,0 +1,30 @@
+---
+title: "My co-authors"
+---
+
+Science is very rarely done alone and the work I have done is no exception.
+I have had the pleasure of working with many capable and generous researchers and I would be remiss to not acknowledge them.
+
+# Current collaborators
+
+- [Katerina Tang](https://kbtang28.github.io/)
+- [William Thompson](https://www.willhwthompson.com/)
+- [Jean-Gabriel Young](https://jgyoung.ca/)
+- [Laurent Hébert-Dufresne](https://laurenthebertdufresne.github.io/)
+- [Nicholas Landry](https://www.nwlandry.com/)
+
+
+# Past collaborators
+
+- [Filippo Radicchi](https://homes.luddy.indiana.edu/filiradi/) (advisor)
+- [Siddharth Patwardhan](https://www.siddharthpatwardhan.com/)
+- [Minsuk Kim](https://minsuk-daniel-kim.me/)
+- [Jack Yeung](https://www.linkedin.com/in/jackcyeung/)
+- [Bill Kay](https://www.linkedin.com/in/billkaymath/)
+- [Jessalyn Bolkema](https://www.linkedin.com/in/jessalyn-bolkema-a99917267/)
+- [Oliver Alvarado Rodriguez](https://www.linkedin.com/in/oliver-alvarado-rod/)
+- [Ilya Amburg](https://sites.google.com/site/ilyaamburg1/home)
+- [Thomas Grubb](https://www.linkedin.com/in/thomas-grubb-70287780/)
+- [Fangfei Lin](https://www.linkedin.com/in/fangfei-fei-lan-5b293711a/)
+- [Sepideh Maleki](https://www.linkedin.com/in/sepideh-maleki-08507460/)
+- [Phil Chodrow](https://www.philchodrow.prof/)

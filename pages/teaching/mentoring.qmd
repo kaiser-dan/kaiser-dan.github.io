@@ -1,0 +1,47 @@
+---
+title: "Mentoring"
+---
+
+<div class="epigraph-wrapper clearfix">
+  <figure class="text-end w-50 float-end">
+    <blockquote class="blockquote">
+      <p>Spoon feeding, in the long run, teaches us nothing but the shape of the spoon.</p>
+    </blockquote>
+    <figcaption class="blockquote-footer">
+      E. M. Forster
+    </figcaption>
+  </figure>
+</div>
+
+
+# Mentoring philosophy
+
+I am a firm believer in the power of a dedicated mentor to bring the best out of a student more than a regiment of homogenized courses ever could.
+I am grateful to have had a handful of fantastic mentors myself who have dedicated uncommon amounts of their time to encouraging my dreams and training my capabilities and I am deeply indebted to them for where I am today, including the late [Dr. Charles Doering](https://lsa.umich.edu/physics/people/in-memoriam/charles-r--doering.html) who owns the lion’s share of credit for my pursuit of research today.
+
+
+# Mentees
+
+Mentees who have agreed to share their information have their websites or LinkedIn pages linked.
+
+## Current mentees
+
+- [Tyler Long](https://www.linkedin.com/in/tyler-charisse-long/) - UVA Data Science
+- [Rudra Davé](https://www.linkedin.com/in/rudra101/) - UVA Biology
+- [Clairice Lou](https://www.linkedin.com/in/clairicelou/) - UVA Data Science
+- [Daniel Gao](https://www.linkedin.com/in/danielgao2766/) - UVA Computer Science
+
+## Former mentees
+
+- [Aidan Schaar](https://www.linkedin.com/in/aidan-schaar-6888a3203/), University of Virginia (2025-2026)
+- Brian Cabral, Indiana University (2024-2025)
+- Jaden Grossbaum, Indiana University (2024-2025)
+- [Jack Yeung](https://www.linkedin.com/in/jackcyeung/), Indiana University (2022-2025)
+- [AJ Slowey](https://www.linkedin.com/in/ava-s-35546022a/), Indiana University (2022-2024)
+- Matei Cloteaux, Indiana University (2022)
+- William Cesaretti, Indiana University (2022)
+- Emma Delph, Indiana University (2021)
+- Cass Kestle, Indiana University (2021)
+- David Majercak, Indiana University (2021)
+- Jason Esquivel, Indiana University (2020)
+- Jesse Greenspun, Indiana University (2020)

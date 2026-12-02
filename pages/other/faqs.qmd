@@ -1,0 +1,9 @@
+---
+title: "Frequently Asked Questions"
+---
+
+::: {.callout-warning title="Under construction"}
+
+I have a few tidbits from questions I have been asked over the years; I am working on compiling and distilling those historical FAQs, and will add new ones as they appear.
+
+:::

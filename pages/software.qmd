@@ -1,0 +1,84 @@
+---
+title: "Software"
+---
+
+I believe scientists have a duty to ensure their work is as reproducible as possible.
+For contemporary computational sciences, this includes transparency of computational tools and software as well as theory and data!
+As such, where possible, each of my publications come with links to relevant source code.
+These are included with the paper listings on my [“Publications”](research/publications.qmd) page and in ["Research Repositories"](#research-repositories) below.
+
+Furthermore, I enjoy contributing to open source software intended to further other’s scientific practices as well.
+In ["Package contributions"](#package-contributions) I have listed the open-source software packages to which I have contributed.
+Additionally, you can find any gists I created to be shared in ["Custom gists"](#custom-gists).
+
+<!-- If you like to spend time in the terminal, check out my [dotfiles]() -->
+
+# Research repositories
+
+## Efficient inference of rankings from multi-body comparisons
+
+Computing rankings in multi-body competitions via the Plackett-Luce model is a straight-forward but non-trivial task.
+The fastest solutions to date are based in iterative solutions to a given system of equations. 
+We develop a faster iteration schema and an efficient C implementation to compute these rankings from competition outcome data.
+
+<a class="btn btn-outline-dark btn-sm" href="https://github.com/jackyeung99/proj_higher-order-ranking" target="_blank" rel="noopener noreferrer">
+    <i class="bi bi-github" role="img" aria-label="Github"></i>
+    Github
+</a>
+
+<!--
+TODO:
+Add reconstruction papers
+-->
+
+# Package contributions
+
+## XGI
+
+I first contributed to XGI in the Spring of 2025 (fixing a bug that tormented my dissertation! Agh!), and contributions since include:
+
+- Bug fixes in v0.9.5
+- Documentation updates in v0.10.x, v.1.0.0
+- Pull request reviews in v0.10.x, v1.0.0
+- Core developer team member
+
+</a> <a class="btn btn-outline-dark btn-sm" href="https://github.com/xgi-org/xgi" target="_blank" rel="noopener noreferrer">
+    <i class="bi bi-github" role="img" aria-label="Github"></i>
+    Github
+</a> <a class="btn btn-outline-dark btn-sm" href="https://pypi.org/project/xgi/" target="_blank" rel="noopener noreferrer">
+    <i class="bi bi-box-seam" role="img" aria-label="Package"></i>
+    Package
+</a>
+</a> <a class="btn btn-outline-dark btn-sm" href="https://xgi.readthedocs.io/en/stable/" target="_blank" rel="noopener noreferrer">
+    <i class="bi bi-journal-bookmark-fill" role="img" aria-label="ReadTheDocs"></i>
+    ReadTheDocs
+</a>
+
+
+# Custom gists
+
+I am a big believer in the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) and so generally try and write any utilities I need as small, self-contained scripts with minimal dependencies.
+I turn some of these into [GitHub Gists](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists#about-gists) and share them freely.
+
+::: {.callout-warning title="Under construction"}
+
+I have some more gists I am tidying up before adding here; if you know I have some code you want to use and it is not up here, just shoot me an [email](mailto:daniel.kaiser@virginia.edu)!
+
+:::
+
+<!-- 
+TODO:
+- Justfile
+ -->
+
+## Fix jsonl
+
+[Julia script](https://gist.github.com/kaiser-dan/0d6679bde9ffb3a9a0de955941994194) to take a directory of `.jsonl` files without newline characters and add the missing newlines.
+
+::: {.callout-note title="Code" collapse=true}
+
+<script src="https://gist.github.com/kaiser-dan/0d6679bde9ffb3a9a0de955941994194.js"></script>
+
+:::
+
+

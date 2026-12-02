@@ -1,0 +1,93 @@
+---
+title: "Daniel Kaiser"
+toc: false
+---
+::: {.grid}
+
+::: {.g-col-12 .g-col-sm-4}
+
+```{=html}
+<div class="grid" style="--bs-columns: 5; row-gap: 0;">
+  <div class="g-col-1 g-col-sm-0"></div>
+  <div class="g-col-3 g-col-sm-5">
+    <picture>
+      <img class="img-fluid" src="assets/images/headshot_dkaiser.jpg">
+    </picture>
+  </div>
+  <div class="g-col-1 g-col-sm-0"></div>
+</div>
+```
+
+:::
+
+::: {.g-col-12 .g-col-sm-8}
+
+I am a Post-Doctoral researcher working with [Dr. Nicholas Landry](https://nwlandry.com) at the [University of Virginia’s Biology Department](https://eebvirginia.org).
+
+My current research interests revolve around understanding multi-body competition complexity and higher-order signatures of social contagion; you can read more about my work on my [“Projects”](./pages/research/projects.qmd) or [“Publications”](./pages/research/publications.qmd) pages.
+
+I am passionate about teaching and mentoring as well; you can find a list of courses I am currently teaching and have taught in the past on my [“Teaching”](./pages/teaching/courses.qmd) page, as well as a list of students I have mentored in research on my [“Mentoring”](./pages/teaching/mentoring.qmd).
+
+Feel free to reach out with any questions or just to chat! Below you can find links to my relevant contacts and profiles.
+
+:::
+
+:::
+
+
+<!-- Spacing between intro blurb and socials -->
+<p style="margin-bottom:1cm"></p>
+
+
+::: {.column-page-inset .text-center}
+```{=html}
+<a class="btn btn-outline-dark", href="mailto:daniel.kaiser@virginia.edu" target="_blank" rel="noopener noreferrer">
+    <i class="ai bi-envelope" role='img' aria-label='Email'></i> Email
+</a>
+<a class="btn btn-outline-dark", href="https://scholar.google.com/citations?user=JllmzbkAAAAJ" target="_blank" rel="noopener noreferrer">
+    <i class="ai ai-google-scholar" role='img' aria-label='Google Scholar'></i> Scholar
+</a>
+<a class="btn btn-outline-dark", href="https://bsky.app/profile/kaiserdaniel.bsky.social/" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-bluesky" role='img' aria-label='Bluesky'></i> Bluesky
+</a>
+<a class="btn btn-outline-dark", href="https://github.com/kaiser-dan" target="_blank" rel="noopener noreferrer">
+    <i class="bi bi-github" role='img' aria-label='Github'></i> Github
+</a>
+<a class="btn btn-outline-dark", href="https://orcid.org/0000-0003-1346-451X" target="_blank" rel="noopener noreferrer">
+    <i class="ai ai-orcid" role='img' aria-label='ORCID'></i> ORCID
+</a>
+<a class="btn btn-outline-dark", href="https://www.linkedin.com/in/daniel-kaiser-4a7b55139/" target="_blank" rel="noopener noreferrer">
+    <i class="bi bi-linkedin" role='img' aria-label='LinkedIn'></i> LinkedIn
+</a>
+<a class="btn btn-outline-dark", href="https://www.researchgate.net/profile/Daniel-Kaiser-9" target="_blank" rel="noopener noreferrer">
+     ResearchGate
+</a>
+<br>
+<br>
+```
+:::
+
+<!-- ## Research Interests
+* The structure and dynamics of complex systems (particularly those involving higher-order interactions)
+* Contagion spread (disease, opinions, etc.)
+* Inference of network structure
+* Open software
+
+## Recent News
+
+* **July 2026**: I will be at [IC2S2 2026](https://ic2s2-2026.org) in Burlington! I am giving a presentation on the [A Blue Start](https://doi.org/10.1038/s41597-026-06920-1) dataset!
+* **June 2026**: I was at [NetSci 2026](https://www.netsci2026.com) in Boston! I gave a talk titled "Cartographic Characterization of Complex Contagions".
+* **May 2026**: I was awarded a [SPARC Grant](https://research.as.virginia.edu/seed-funding) for the project "Understanding information diffusion on social media through the lens of ideological groups."
+* **May 2026**: Paper accepted! "NotD: The network of the day" in collaboration with Abhay Gupta and Jessica Taggart is accepted at Connections!
+* **May 2026**: I was awarded a [Ralph E. Powe Junior Faculty Enhancement Award](https://www.orau.org/news/releases/2026/orau-awards-180k-in-research-grants-to-36-junior-faculty.html) for the project "Investigating how groups shape the diffusion of content on social media platforms."
+* **May 2026**: New preprint out! [The nestedness of higher-order networks](https://arxiv.org/abs/2605.18420) in collaboration with Tim LaRock, Yanting Zhang, Jean-Gabriel Young, Nicole Eikmeier, and Renaud Lambiotte. We survey and unify different measures of higher-order inclusion structure.
+* **May 2026**: New preprint out! [The interplay of network structure and correlated infectious traits in epidemic models](https://arxiv.org/abs/2605.12773) with my grad student Abhay Gupta. Check it out!
+* **May 2026**: I gave a talk at the [Department of Genome Sciences](https://med.virginia.edu/genome-sciences/) annual retreat.
+* **April 2026**: ["A Blue Start: A large-scale pairwise and higher-order social network dataset"](https://doi.org/10.1038/s41597-026-06920-1) is now published in Scientific Data!
+* **March 2026**: New preprint posted! [Higher-order interactions at scientific conferences influence team formation](https://arxiv.org/abs/2603.02571) in collaboration with [Emma Zajdela](https://sites.northwestern.edu/emmazajdela/).
+* **December 2025**: New article published! [HIF: The hypergraph interchange format for higher-order networks](https://doi.org/10.1017/nws.2025.10018) out in Network Science!
+* **November 2025**: I gave a talk titled "A Practical Guide to Higher-Order Networks" at [Datapalooza](https://datascience.virginia.edu/pages/datapalooza)
+* **October 2025**: Laurent Hébert-Dufresne and I wrote a news article for SIAM News on doing group science with XGI. Read it [here](https://www.siam.org/publications/siam-news/articles/group-science-the-open-source-study-of-higher-order-networks-with-xgi/)!
+* **September 2025**: New article published! [Stochastic diffusion with approximate master equations with mean-field limits](https://doi.org/10.1098/rsos.250726) out in Royal Society Open Science!
+
+[Older news](news.qmd) -->

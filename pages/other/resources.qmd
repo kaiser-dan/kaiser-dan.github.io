@@ -1,0 +1,9 @@
+---
+title: "Resources"
+---
+
+::: {.callout-important title="Coming soon!"}
+
+I'm working on this page and targeting an upload end of 2026; stay tuned!
+
+:::

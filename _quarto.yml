@@ -1,0 +1,86 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  # resources:
+  #   - CNAME
+  
+
+website:
+  open-graph: true
+  title: "Daniel Kaiser"
+  site-url: https://kaider-dan.com
+  repo-url: https://github.com/kaiser-dan/kaiser-dan.github.io
+  favicon: assets/icons/uva.ico
+  
+
+  navbar:
+    style: "floating"
+    background: dark
+    foreground: light
+    left:
+      - text: Home
+        href: index.qmd
+      - text: About
+        menu: 
+          - text: Me
+            href: pages/about/about.qmd
+          - text: My co-authors
+            href: pages/about/coauthors.qmd
+          - text: My department
+            href: https://www.eebvirginia.org/
+      - text: Research
+        menu:
+          - text: Projects
+            href: pages/research/projects.qmd
+          - text: Publications
+            href: pages/research/publications.qmd
+          # - text: Talks and posters
+          #   href: pages/research/talks.qmd
+      - text: Teaching
+        menu:
+          - text: Mentoring
+            href: pages/teaching/mentoring.qmd
+          - text: Courses and lectures
+            href: pages/teaching/courses.qmd
+          - text: Workshops and outreach
+            href: pages/teaching/workshops.qmd
+      - text: Software
+        href: pages/software.qmd
+      - text: CV
+        href: assets/docs/CV_Kaiser-Daniel.pdf
+      - text: Other
+        menu:
+          - text: FAQs
+            href: pages/other/faqs.qmd
+          - text: Resources
+            href: pages/other/resources.qmd
+          - text: Cat pictures
+            href: pages/other/gallery.qmd
+    search: true
+    pinned: true
+
+
+  page-footer:
+    border: true
+    background: dark
+    foreground: light
+    center: 
+      - icon: envelope
+        href: mailto:daniel.kaiser@virginia.edu
+      - icon: github
+        href: https://github.com/kaiser-dan
+      - icon: assets/icons/bluesky.svg
+        href: https://bsky.app/profile/kaiserdaniel.bsky.social
+
+format:
+  html:
+    theme: spacelab
+    toc: true
+    smooth-scroll: true
+    html-math-method: katex
+    include-in-header:
+      - includes.html
+    footnotes-hover: false
+    code-fold: true
