@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>A Cute Lil’ Guy – Daniel Kaiser</title>
+<title>Blog – Daniel Kaiser</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -29,7 +29,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../assets/images/uva.ico" rel="icon">
+<link href="../assets/icons/uva.ico" rel="icon">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -39,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-325a2bc96a4544571ee699c301116452.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b642fea6c6f21397dfed77ffd2841306.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -67,13 +69,84 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-<script src="https://d3js.org/d3.v7.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
 
-<meta property="og:title" content="A Cute Lil’ Guy – Daniel Kaiser">
-<meta property="og:image" content="https://kaiser-dan.github.io/assets/salem/20221002_081743.jpg">
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<meta property="og:title" content="Blog – Daniel Kaiser">
 <meta property="og:site_name" content="Daniel Kaiser">
 </head>
 
@@ -99,6 +172,25 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="../pages/about/about.html">
+ <span class="dropdown-text">Me</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pages/about/coauthors.html">
+ <span class="dropdown-text">My co-authors</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://www.eebvirginia.org/">
+ <span class="dropdown-text">My department</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Research</span>
     </a>
@@ -114,58 +206,51 @@ ul.task-list li input[type="checkbox"] {
     </ul>
   </li>
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching--mentoring" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Teaching &amp; mentoring</span>
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Teaching</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching--mentoring">    
-        <li>
-    <a class="dropdown-item" href="../pages/teaching/teaching.html">
- <span class="dropdown-text">Teaching</span></a>
-  </li>  
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching">    
         <li>
     <a class="dropdown-item" href="../pages/teaching/mentoring.html">
  <span class="dropdown-text">Mentoring</span></a>
   </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Resources</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">    
         <li>
-    <a class="dropdown-item" href="../pages/resources/resources.html">
- <span class="dropdown-text">Resources</span></a>
+    <a class="dropdown-item" href="../pages/teaching/courses.html">
+ <span class="dropdown-text">Courses and lectures</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../pages/resources/software.html">
- <span class="dropdown-text">Software</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">About</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
-        <li>
-    <a class="dropdown-item" href="../pages/aboutme.html">
- <span class="dropdown-text">Myself</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../pages/coauthors.html">
- <span class="dropdown-text">Co-authors</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://www.eebvirginia.org/">
- <span class="dropdown-text">Department</span></a>
+    <a class="dropdown-item" href="../pages/teaching/workshops.html">
+ <span class="dropdown-text">Workshops and outreach</span></a>
   </li>  
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="../assets/docs/CV_Kaiser_Daniel.pdf"> 
+    <a class="nav-link" href="../pages/software.html"> 
+<span class="menu-text">Software</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../assets/docs/CV_Kaiser-Daniel.pdf"> 
 <span class="menu-text">CV</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-other" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Other</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-other">    
+        <li>
+    <a class="dropdown-item" href="../pages/other/faqs.html">
+ <span class="dropdown-text">FAQs</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pages/other/resources.html">
+ <span class="dropdown-text">Resources</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../pages/other/gallery.html">
+ <span class="dropdown-text">Cat pictures</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -177,27 +262,15 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#wearing-a-bowtie" id="toc-wearing-a-bowtie" class="nav-link active" data-scroll-target="#wearing-a-bowtie">Wearing a bowtie</a></li>
-  <li><a href="#doing-some-inference-calculations" id="toc-doing-some-inference-calculations" class="nav-link" data-scroll-target="#doing-some-inference-calculations">Doing some inference calculations</a></li>
-  <li><a href="#walking-a-mile-in-my-slippers" id="toc-walking-a-mile-in-my-slippers" class="nav-link" data-scroll-target="#walking-a-mile-in-my-slippers">Walking a mile in my slippers</a></li>
-  <li><a href="#upset-i-woke-him-up" id="toc-upset-i-woke-him-up" class="nav-link" data-scroll-target="#upset-i-woke-him-up">Upset I woke him up</a></li>
-  <li><a href="#sharing-coffee-in-his-tree-cape" id="toc-sharing-coffee-in-his-tree-cape" class="nav-link" data-scroll-target="#sharing-coffee-in-his-tree-cape">Sharing coffee in his tree cape</a></li>
-  <li><a href="#showing-off-his-hunting-prowess" id="toc-showing-off-his-hunting-prowess" class="nav-link" data-scroll-target="#showing-off-his-hunting-prowess">Showing off his hunting prowess</a></li>
-  <li><a href="#resting-and-putting-a-crick-in-his-neck" id="toc-resting-and-putting-a-crick-in-his-neck" class="nav-link" data-scroll-target="#resting-and-putting-a-crick-in-his-neck">Resting and putting a crick in his neck</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">A Cute Lil’ Guy</h1>
+<h1 class="title">Blog</h1>
 </div>
 
 
@@ -214,38 +287,37 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="wearing-a-bowtie" class="level2">
-<h2 class="anchored" data-anchor-id="wearing-a-bowtie">Wearing a bowtie</h2>
-<p><img src="../assets/salem/20221002_081743.jpg" class="img-fluid"></p>
-</section>
-<section id="doing-some-inference-calculations" class="level2">
-<h2 class="anchored" data-anchor-id="doing-some-inference-calculations">Doing some inference calculations</h2>
-<p><img src="../assets/salem/20221005_100656.jpg" class="img-fluid"></p>
-</section>
-<section id="walking-a-mile-in-my-slippers" class="level2">
-<h2 class="anchored" data-anchor-id="walking-a-mile-in-my-slippers">Walking a mile in my slippers</h2>
-<p><img src="../assets/salem/20221104_234900.jpg" class="img-fluid"></p>
-</section>
-<section id="upset-i-woke-him-up" class="level2">
-<h2 class="anchored" data-anchor-id="upset-i-woke-him-up">Upset I woke him up</h2>
-<p><img src="../assets/salem/20221109_181449.jpg" class="img-fluid"></p>
-</section>
-<section id="sharing-coffee-in-his-tree-cape" class="level2">
-<h2 class="anchored" data-anchor-id="sharing-coffee-in-his-tree-cape">Sharing coffee in his tree cape</h2>
-<p><img src="../assets/salem/20221217_115403.jpg" class="img-fluid"></p>
-</section>
-<section id="showing-off-his-hunting-prowess" class="level2">
-<h2 class="anchored" data-anchor-id="showing-off-his-hunting-prowess">Showing off his hunting prowess</h2>
-<p><img src="../assets/salem/20221220_230836.jpg" class="img-fluid"></p>
-</section>
-<section id="resting-and-putting-a-crick-in-his-neck" class="level2">
-<h2 class="anchored" data-anchor-id="resting-and-putting-a-crick-in-his-neck">Resting and putting a crick in his neck</h2>
-<p><img src="../assets/salem/20221227_202405.jpg" class="img-fluid"></p>
 
 
-</section>
 
-</main> <!-- /main -->
+
+<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1708059600000" data-listing-file-modified-sort="1792336634871" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="304">
+<div class="thumbnail"><a href="../blog/posts/2024-02-16_perspectives/index.html" class="no-external">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/2024-02-16_perspectives/index.html" class="no-external">Some perspectives on higher-order networks</a>
+</h3>
+<div class="delink listing-description"><a href="../blog/posts/2024-02-16_perspectives/index.html" class="no-external">
+Over the past 3ish months, I have, in collaboration with some awesome coauthors, published two papers that express some of my thoughts and ideas surrounding the potential of…
+</a></div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/2024-02-16_perspectives/index.html" class="no-external">
+<div class="listing-date">
+Feb 16, 2024
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -318,7 +390,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/kaiser-dan\.github\.io");
+        var filterRegex = new RegExp("https:\/\/kaider-dan\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -630,6 +702,38 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:daniel.kaiser@virginia.edu">
+      <i class="bi bi-envelope" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/kaiser-dan">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/kaiserdaniel.bsky.social">
+      <i class="bi bi-assets/icons/bluesky.svg" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

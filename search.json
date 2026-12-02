@@ -1,275 +1,177 @@
 [
   {
-    "objectID": "pages/values.html",
-    "href": "pages/values.html",
-    "title": "Lab Values",
+    "objectID": "pages/teaching/workshops.html",
+    "href": "pages/teaching/workshops.html",
+    "title": "Workshops and outreach",
     "section": "",
-    "text": "Attribution: Sammy Katta\n\n\nThe pledge: “[This poster is] meant to show that racial justice and support for marginalized communities cannot be separated from the practice of science. We must actively work to recognize the obstacles that scientists (and potential scientists) from marginalized communities face, and dismantle structures of power that prevent them from succeeding. We must also consider the effects of our research and research choices on marginalized communities.”\nOur lab is a safe space for scholars of all identities and from all backgrounds. We believe that the best science is done when people are part of a community which values them, advocates for them, and supports them. We welcome and support all members of our community regardless of age, sex, gender identity, gender expression, sexual orientation, pregnancy, marital status, family structure, disability, ethnicity, race, religion, nationality, education, or socio-economic background. Our lab operates under the ethos of prioritizing individual well-being, curiosity, and science without barriers.\nIndividual well-being. In our lab, our health comes first. Mental health is extremely important in making it through a PhD and being in academia in general. We do this by fostering a culture where we communicate our needs and, in response, adjust expectations, deadlines, and workload. There is a lot of “failure” in science (and life in general!) and our lab embraces it. We share not only our successes, but our failures as well.\nCuriosity. Our lab starts by asking “why?” and “what if?” and see where it leads. We aren’t limited by disciplinary boundaries, but rather, widen our circle and learn from others. We do this by encouraging collaboration across disciplines, entertaining unconventional ideas, and seeking to understand other perspectives.\nScience without barriers. Our lab is committed to open science. This means sharing all of our code and data whenever possible. It means sharing our preprints of our work and getting feedback from the scientific community. It means using open-source software and data resources so that everyone can access our work."
+    "text": "Workshops\nWorkshops for working scientists\n\nAssistant Instructor, Introduction to Network Science (The Network Science Society) - Summer 2024\n\n\n\nCamps\nCamps for high-schoolers or college students\n\nMichigan Math and Science Scholars Program (Mathematics and Art section) - Summer 2025\nLuddy Pre-College Science and Technology Program - Summer 2024\nLuddy Pre-College Science and Technology Program - Summer 2023\nLuddy Pre-College Science and Technology Program - Summer 2022"
   },
   {
-    "objectID": "pages/teaching/mentoring.html",
-    "href": "pages/teaching/mentoring.html",
-    "title": "Mentoring",
+    "objectID": "pages/teaching/courses.html",
+    "href": "pages/teaching/courses.html",
+    "title": "Courses and lectures",
     "section": "",
-    "text": "Warning\n\n\n\nThis page is under construction!\n\n\n\nMentoring Philosophy\nI am a firm believer in the power of a dedicated mentor to bring the best out of a student more than a regiment of homogenized courses ever could. I am grateful to have had a handful of fantastic mentors myself who have dedicated uncommon amounts of their time to encouraging my dreams and training my capabilities and I am deeply indebted to them for where I am today, including the late Dr. Charles Doering who owns the lion’s share of credit for my pursuit of research today.\n\n\nStudents\nMost of my student’s have worked with me through the Undergraduate Opportunity in Computing (UROC) program offered by the Luddy School of Informatics, Computing, and Engineering at Indiana University."
+    "text": "In learning you will teach and in teaching you will learn.\n\n\n\nPhil Collins\nI do not currently teach any courses.\nBelow is a record of past courses I have taught."
   },
   {
-    "objectID": "pages/resources/software.html",
-    "href": "pages/resources/software.html",
-    "title": "Software",
+    "objectID": "pages/teaching/courses.html#indiana-university",
+    "href": "pages/teaching/courses.html#indiana-university",
+    "title": "Courses and lectures",
+    "section": "Indiana University",
+    "text": "Indiana University\n\nMathematical Foundations of Informatics (I201) - Fall 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Summer 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Summer 2022 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2022\nInformation Infrastructure II (I211) - Fall 2021\nMathematical Foundations of Informatics (I201) - Summer 2021 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2021\nUsable Privacy and Security (I590) - Spring 2021\nLegal and Social Informatics of Security (I330) - Fall 2020\nPerformance Analytics (I369) - Spring 2020\nLegal and Social Informatics of Security (I330) - Fall 2019"
+  },
+  {
+    "objectID": "pages/teaching/courses.html#university-of-michigan",
+    "href": "pages/teaching/courses.html#university-of-michigan",
+    "title": "Courses and lectures",
+    "section": "University of Michigan",
+    "text": "University of Michigan\n\nIntroduction to Differential Geometry (MATH 433) - Winter 2017 (Guest Lecture)"
+  },
+  {
+    "objectID": "pages/research/talks.html",
+    "href": "pages/research/talks.html",
+    "title": "Talks and posters",
     "section": "",
-    "text": "I believe scientists have a duty to ensure their work is as reproducible as possible. For contemporary computational sciences, this includes transparency of computational tools and software as well as theory and data! As such, where possible, each of my publications come with links to relevant source code. These are included with the paper listings on my “Publications” page.\nFurthermore, I enjoy contributing to open source software intended to further other’s scientific practices as well. Below I have listed the codebases I have contributed to that are deisgned to be used as packages. Note that code associated to papers that is not designed to be packaged or extensible are not listed here.\n\nxgi\nThe CompleX Group Interactions (XGI) library provides data structures and algorithms for modeling and analyzing complex systems with group (higher-order) interactions.\nMany datasets can be represented as graphs, where pairs of entities (or nodes) are related via links (or edges). Examples are road networks, energy grids, social networks, neural networks, etc. However, in many other datasets, more than two entities can be related at a time. For example, many scientists (entities) can collaborate on a scientific article together (links), and multiple email accounts (entities) can all participate on the same email thread (links). In this latter case, graphs no longer present a viable alternative to represent such datasets. It is for this kind of datasets, where the interactions are given among groups of more than two entities (also called higher-order interactions), that XGI was designed for.\nXGI is implemented in pure Python and is designed to seamlessly interoperate with the rest of the Python scientific stack (numpy, scipy, pandas, matplotlib, etc). XGI is designed and developed by network scientists with the needs of network scientists in mind.\n\n        \n        Website\n     \n        \n        Github\n     \n        \n        Package\n    \nhypercontagion\nHyperContagion is a Python package for the simulation and visualization of contagion processes on complex systems with group (higher-order) interactions.\n\n        \n        Website\n     \n        \n        Github\n     \n        \n        Package\n    \nEfficient inference of rankings from multi-body comparisons\nComputing rankings in multi-body competitions via the Plackett-Luce model is a straight-forward but non-trivial task. The fastest solutions to date are based in iterative solutions to a given system of equations. We develop a faster iteration schema and an efficient C implementation to compute these rankings from competition outcome data.\nImplementation accompanying our paper \"Efficient inference of rankings from multi-body comparisons.\"”\n\n        \n        Github"
+    "text": "Talks\n\n\nPosters"
   },
   {
-    "objectID": "pages/research/publications.html",
-    "href": "pages/research/publications.html",
-    "title": "Publications",
+    "objectID": "pages/research/projects.html",
+    "href": "pages/research/projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "Here you can find a complete list of my publications, sorted in descending order by publication year. For a grouping by research topic, see my “Projects” page.\nPublished\n\nJack Yeung, Daniel Kaiser, and Filippo Radicchi, \"Efficient inference of rankings from multibody comparisons\", Physical Review E (2025).\n        \n        PDF\n     \n        \n        Preprint\n     \n        \n        Code\n     \n        \n        Published\n    \nDaniel Kaiser, Siddharth Patwardhan, Minsuk Kim, and Filippo Radicchi, \"Reconstruction of multiplex networks via graph embeddings\", Physical Review E (2024).\n        \n        PDF\n     \n        \n        Preprint\n     \n        \n        Code\n     \n        \n        Published\n    \nJuergen Kritschgau, Daniel Kaiser, Oliver Alvarado Rodriguez, Ilya Amburg, Jessalyn Bolkema, Thomas Grubb, Fangfei Lin, Sepideh Maleki, Phil Chodrow, and Bill Kay, \"Community detection in hypergraphs via mutual information maximization\", Nature: Scientific Reports (2024).\n        \n        PDF\n     \n        \n        Preprint\n     \n        \n        Published\n    \nDaniel Kaiser, Siddharth Patwardhan, and Filippo Radicchi, \"Multiplex reconstruction with partial information\", Physical Review E (2023).\n        \n        PDF\n     \n        \n        Preprint\n     \n        \n        Code\n     \n        \n        Published\n    \n\nPreprints\n\n\nCurrently no unpublished work."
+    "text": "Here you can find brief descriptions and references for the various research projects I have been/am currently a part of.\nCurrent research\n\nEmergent contagion complexity\nComplex contagions—contagions which require multiple exposures for infection—typically spread in a population according to a sigmoid kernel. We show that heterogeneously mixed subpopulations with distinct but simple contagion kernels can produce the same inferred kernel as a single contagion kernel, suggesting contagion mechanism selection from kernel inference is confounded with network structure.\nReferences:\n\n(Under review) Emergent contagion complexity: Disentangling mechanistic complexity from correlated heterogeneity\n\nRankings in multi-body competitions\n\nThe 20th century saw dramatic strides in social choice theory and the problem of rankings, i.e., of computing some coherent ranking on a set of alternatives given a collection of individual preferences that may, in the aggregate view, conflict with each other. One model tackling this ranking computation is the Plackett-Luce model, an extension of the famous Bradley-Terry model into preferences among more than two alternatives at a time. We extend recent work on efficiently calculating rankings in the Bradley-Terry model to the Plackett-Luce model, thus allowing scalable ranking computations when preferences are made among an arbitrary number of alternatives.\nReferences:\n\nEfficient inference of rankings from multibody competitions\n\nPast research\nCommunity detection in hypergraphs\n\nCommunity detection in graphs is known to be related to a graph compression problem such as described by Rosvall and Bergstrom in their paper “An information-theoretic framework for resolving community structure in complex networks.” We extend their framework to the hypergraph setting, so that we can partition the nodes of a hypergraph into communities such that the community structure is maximally informative of the underlying hypergraph structure.\nReferences:\n\nCommunity detection in hypergraphs via mutual information maximization\n\nMultiplex reconstruction\n\nMultiplex networks extend classical network theory by allowing for the same set of entities to interact in a variety of ways. Observing multiplex structures directly is not always an easy task, however, and is prone to a variety of errors. One such observation error that does not have an analogy in classical network theory is a failure to observe the type of interaction, merely its existence in some layer. We develop a framework to infer the most likely multiplex structure given some partial observations of the full multiplex structure and observation of the aggregate topology.\nReferences:\n\nReconstructing multiplex networks via graph embeddings\nMultiplex reconstruction via partial information"
   },
   {
-    "objectID": "pages/people.html#nicholas-landry-pi",
-    "href": "pages/people.html#nicholas-landry-pi",
-    "title": "Lab members",
-    "section": "Nicholas Landry, PI",
-    "text": "Nicholas Landry, PI\n Nicholas Landry is an Assistant Professor in the Biology Department at the University of Virginia. Nicholas is interested in the way that group interactions affect the dynamics of contagion spread, the structure of higher-order social systems, using data to inform mathematical models, and open-source software. Nicholas is one of the founding members of the XGI project, a software package for analyzing, modeling, and visualizing higher-order networks. Nicholas Landry was the TGIR Postdoctoral Research Fellow in the Vermont Complex Systems Center at the University of Vermont. Prior to his position at UVM, he completed a Ph.D. in Applied Mathematics at the University of Colorado Boulder. Nicholas also obtained a B.S. in Mechanical Engineering at the University of New Hampshire and worked as an engineer at a manufacturing company in Seacoast New Hampshire.\n\n\n     Email\n\n\n     Website"
-  },
-  {
-    "objectID": "pages/people.html#daniel-kaiser-postdoc",
-    "href": "pages/people.html#daniel-kaiser-postdoc",
-    "title": "Lab members",
-    "section": "Daniel Kaiser, Postdoc",
-    "text": "Daniel Kaiser, Postdoc\n Daniel’s research interests are often evolving, currently including multi-dimensional higher-order interactions and lossy compressions, the role of homophily and complementarity in hypergraph growth, and community detection in hypergraphs. He is also interested in and maintains some projects concerning efficient multi-body ranking algorithms and surprising competitive outcomes, equitable transportation infrastructure through a field theory lens, and the creation of non-polarizing recommendation systems. Before joining the Landry Lab at UVA, Daniel completed a Ph.D. in Informatics at Indiana University under the supervision of Dr. Filippo Radicchi and a B.S. in Mathematics from the University of Michigan.\n\n\n     Email\n\n\n     Website"
-  },
-  {
-    "objectID": "pages/people.html#charlotte-greene-phd-student",
-    "href": "pages/people.html#charlotte-greene-phd-student",
-    "title": "Lab members",
-    "section": "Charlotte Greene, PhD Student",
-    "text": "Charlotte Greene, PhD Student\n Charlotte is as evolutionary biology and behavioral ecology PhD candidate being co-advised by Prof. Landry and Butch Brodie. They study environmental drivers of variation in sexual selection across space and time. Their work primarily focuses on the role of population demographics, age, and behavior in the evolution of weaponry in male forked fungus beetles. Charlotte is excited about expanding their research to apply contagion-based computational approaches to studying aggression and social behaviors. When not staring at beetles, Charlotte most enjoys running, dancing, and reading.\n\n\n     Email\n\n\n     LinkedIn"
-  },
-  {
-    "objectID": "pages/people.html#andy-grieve-phd-student",
-    "href": "pages/people.html#andy-grieve-phd-student",
-    "title": "Lab members",
-    "section": "Andy Grieve, PhD Student",
-    "text": "Andy Grieve, PhD Student\n Andy is a 2nd year Ph.D. student in the Kasimatis Lab studying sexual conflict. He is an EXPAND fellow for the 2025-2026 academic year, co-advised by Prof. Landry. He is interested in how sexes share autosomal genetic material, but experience differentiated phenotypes. His studies focus on sexual conflict, and the molecular mechanisms that can reduce sexual conflict. Outside of the lab Andy enjoys trail running, rock climbing, and reading.\n\n\n     Email\n\n\n     LinkedIn"
-  },
-  {
-    "objectID": "pages/people.html#abhay-gupta-phd-student",
-    "href": "pages/people.html#abhay-gupta-phd-student",
-    "title": "Lab members",
-    "section": "Abhay Gupta, PhD Student",
-    "text": "Abhay Gupta, PhD Student\n I come from Delhi, India—a city full of energy and diversity. I completed my Master’s in Biology, during which I developed a strong interest in studying the evolution of adaptations using theoretical and computational approaches.\nMy research so far has explored topics like sexual conflict, sexual convolution, cancer systems, and the evolution of sex-biased cooperation. Moving forward, I’m excited to expand my work during my PhD, combining both wet and dry lab methods to tackle questions in evolution and ecology. One area I’m particularly curious about is the evolution of contagion spread—whether in pathogens or ideas—exploring how opinions or diseases propagate within communities and eventually develop strategies to combat this spread (for the diseases). Outside the lab, you’ll find me deep into either video or board games, hunting for the best coffee and beer spots, or exploring cities and nature. I’m always up for a chat about evolutionary theories over a cold brew or a round of Avalon!\nI’m looking forward to joining the lab, learning from everyone, and contributing to meaningful research!\n\n\n     Email"
-  },
-  {
-    "objectID": "pages/people.html#you",
-    "href": "pages/people.html#you",
-    "title": "Lab members",
-    "section": "You?",
-    "text": "You?\nAre you interested in any of the lab’s research areas? If so, reach out to nicholas.landry@virginia.edu!"
-  },
-  {
-    "objectID": "pages/people.html#lab-alumni",
-    "href": "pages/people.html#lab-alumni",
-    "title": "Lab members",
-    "section": "Lab Alumni",
-    "text": "Lab Alumni\n\nUndergraduate\n\nAhmed Ahmed, Summer 2025"
-  },
-  {
-    "objectID": "pages/aboutme.html",
-    "href": "pages/aboutme.html",
-    "title": "About Me",
+    "objectID": "pages/other/gallery.html",
+    "href": "pages/other/gallery.html",
+    "title": "Picture gallery of my cats",
     "section": "",
-    "text": "Hello! My name is Daniel Kaiser and I am a post-doctoral researcher at the University of Virginia. I completed my Ph.D. in network science at the University of Indiana in 2025; for a complete history, see my CV."
+    "text": "Under construction\n\n\n\nI am working on designing a beautiful gallery for my two amazing cats, Salem and Ghost! Please be patient while this page is constructed. Here is a photo of the two of them being cuties to wet your appetite!"
   },
   {
-    "objectID": "pages/aboutme.html#who-i-am-within-science",
-    "href": "pages/aboutme.html#who-i-am-within-science",
-    "title": "About Me",
-    "section": "Who I am within Science",
-    "text": "Who I am within Science\nThe sort of projects I work on and the things I think about are summarized nicely on my “Projects” page.\nThere is, of course, more to “doing science” than research alone. In university labs alone there are expectations to spend time on administrative tasks, teaching, and a myriad of other tasks generally considered “service.” While I put in my time teaching, managing administrative events, reviewing other’s work, I find I have a real passion for mentoring. It is well-known that a supportive mentor can provide a radically different experience for a mentee than a non-supportive one, even if they are less “famous” in their field. With an ever increasing amount of people pursuing doctorates but stagnating university positions, advisors in academic positions are often too busy fighting to stay afloat in academia’s competitive on market to spend quality time mentoring the next generation of scientists. While I don’t pretend to be immune from “being too busy,” I devote time to mentor a variety of undergraduate students in research and computational sciences. You can read all about my mentees, what we have worked on together, and where they are now on my “Mentoring” page."
-  },
-  {
-    "objectID": "pages/aboutme.html#who-i-am-aside-from-science",
-    "href": "pages/aboutme.html#who-i-am-aside-from-science",
-    "title": "About Me",
-    "section": "Who I am aside from Science",
-    "text": "Who I am aside from Science\nOf course, while I am passionate about my scientific work I do have a personality beyond research! When I’m not in the lab, I enjoy exploring local parks and forests, playing video games, leather-craft and some electronics tinkering, and hanging out with my #1 coauthor, Salem my cat.\nI am also an avid believer in the role of scientists in society extending beyond research. Scientists are citizens of the society in which they live and work and, while the research they produce is valuable, they have a responsibility to engage socially as well. The image of a scientist as an aloft, pretentious entity separate from the rest of humanity, sitting in their ivory tower may seem humurous and out-dated to those of us working in contemporary research labs, but for many people this is the primary image they have of a scientist."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Daniel Kaiser, Ph.D.",
+    "objectID": "pages/about/coauthors.html",
+    "href": "pages/about/coauthors.html",
+    "title": "My co-authors",
     "section": "",
-    "text": "I am a Post-Doctoral researcher working with Dr. Nicholas Landry at the University of Virginia’s Biology Department.\nMy current research interests revolve around understanding multi-body competition complexity and higher-order signatures of social contagion; you can read more about my work on my “Projects” or “Publications” pages.\nI am passionate about teaching and mentoring as well; you can find a list of courses I am currently teaching and have taught in the past on my “Teaching” page, as well as a list of students I have mentored in research on my “Mentoring”.\nFeel free to reach out with any questions or just to chat! Below you can find links to my relevant contacts and profiles.\n\n\n\n     Email\n\n\n\n     GitHub\n\n\n\n\n     ResearchGate\n\n\n\n     BlueSky"
+    "text": "Science is very rarely done alone and the work I have done is no exception. I have had the pleasure of working with many capable and generous researchers and I would be remiss to not acknowledge them.\n\nCurrent collaborators\n\nKaterina Tang\nWilliam Thompson\nJean-Gabriel Young\nLaurent Hébert-Dufresne\nNicholas Landry\n\n\n\nPast collaborators\n\nFilippo Radicchi (advisor)\nSiddharth Patwardhan\nMinsuk Kim\nJack Yeung\nBill Kay\nJessalyn Bolkema\nOliver Alvarado Rodriguez\nIlya Amburg\nThomas Grubb\nFangfei Lin\nSepideh Maleki\nPhil Chodrow"
   },
   {
     "objectID": "news.html",
     "href": "news.html",
     "title": "Older news",
     "section": "",
-    "text": "August 2025: The Landry Lab is established at the University of Virginia."
+    "text": "July 2025: Correction to The simpliciality of higher-order networks posted! TL;DR: Small denominator issue kindly pointed out by François Théberge which was corrected for notational consistency, but doesn’t change the conclusions of the article.\nJuly 2025: I spent a week at Mountain Lake Biological Station, working on a project with Charlotte Greene.\nJuly 2025: New preprint on the arXiv! “HIF: The hypergraph interchange format for higher-order networks” in collaboration with Martín Coll, Cliff A. Joslyn, Nicholas W. Landry, Quintino Francesco Lotito, Audun Myers, Joshua Pickard, Brenda Praggastis, Przemysław Szufel! We introduce a standard for sharing higher-order network data between software packages, research projects, and groups!\nJune 2025: I attended NetSci 2025 in Maastricht, NL, where I organized the Software and Data for Supporting Network Science satellite workshop and presented work on sampling from the hypergraph configuration model. I also handed off the Zachary Karate Club award to Arash Badie-Modiri. A photo of the hand-off.\nMay 2025: New preprint on the arXiv! “A Blue Start: A large-scale pairwise and higher-order social network dataset” in collaboration with Alyssa Smith, Ilya Amburg, Sagar Kumar, and Brooke Foucault Welles!\nMay 2025: I taught “A Practical Guide to Modeling with Higher-order Networks” with Laurent Hébert-Dufresne as a minitutorial at the SIAM Conference on Applications of Dynamical Systems (DS25) in Denver, CO! I also gave a talk on “Opinion disparity in hypergraphs with community structure: theory and practice”.\nMay 2025: “Governance as a complex, networked, democratic, satisfiability problem” is now published in npj Complexity!\nApril 2025: I was an invited panelist at the Social Contagions, Artificial Intelligence, and Democracy Workshop at UVA.\nMarch 2025: I presented our paper “Governance as a complex, networked, democratic, satisfiability problem” at the APS Global Physics Summit in Anaheim, CA.\nMarch 2025: I gave a talk at the Bryn Mawr Bi-Co Math Colloquium.\nFebruary 2025: I gave the UVA Statistics Colloquium talk about network reconstruction from data.\nJanuary 2024: I became a courtesy faculty member in the School of Data Science! This will foster many exciting cross-school collaborations.\nDecember 2024: New preprint on the structure of effective governance is now posted!\nNovember 2024: I gave a talk in the Statistics Department at Grinnell College.\nOctober 2024: I chatted with the Quantum Photonics Club on Clubhouse about my work on “Reconstructing networks from simple and complex contagions”. Listen to it here.\nOctober 2024: I gave a talk at the “Spreading on social networks – theory and applications” workshop at Rutgers University. Here are photos of my talk and the group photo.\nOctober 2024: “Reconstructing networks from simple and complex contagions” has been published as a letter in Physical Review E!\nAugust 2024: Two new preprints were posted: one presenting a theoretical model of a physical reservoir computer and the other presenting a new method for efficiently and accurately simulating diffusion processes with a high degree of stochasticity.\nAugust 2024: I started as an Assistant Professor of Biology at the University of Virginia!\nJuly 2024: I moved from Burlington, VT to Charlottesville, VA!\nJune 2024: I was at NetSci in Quebec City and talked about my recent work on network reconstruction and about XGI at the Software Tools for Network Science satellite. My talk on network reconstruction won the Zachary’s Karate Club Trophy. Here are photos of my talk referencing the ZKC network and of the trophy presentation.\nMay 2024: Yifei (Bell) Luo, an undergraduate at Middlebury College, co-mentored by Phil Chodrow and me, presented his undergraduate thesis titled “Efficient sampling of configuration model random hypergraphs”! Very proud of him!\nApril 2024: I accepted an offer as an Assistant Professor in the Department of Biology at the University of Virginia, as an interdisciplinary hire through the Contagion Science program! I will start in August 2024 and will be looking for a postdoc and several PhD students, so stay tuned!\nApril 2024: Joint work with Will Thompson, Laurent Hébert-Dufresne, and Jean-Gabriel Young titled “Reconstructing networks from simple and complex contagions” is now on ArXiv!\nApril 2024: I was an invited speaker at the WINQ Program on Complex and Quantum Systems workshop in Stockholm, Sweden!\nApril 2024: I gave a talk at the Interaction Data Lab at LPI Paris on the limitations of models and measures for capturing higher-order structure.\nMarch 2024: Joint work with Nicole Eikmeier and Jean-Gabriel Young titled “The simpliciality of higher-order networks” was published in EPJ Data Science!\nMarch 2024: I taught a GNSP topic course on networks with higher-order interactions at the APS March Meeting, along with Ginestra Bianconi and Baruch Barzel. The materials are located on Github.\nFebruary 2024: Joint work with Ilya Amburg, Mirah Shi, and Sinan Aksoy titled “Filtering higher-order datasets” was published in the Journal of Physics: Complexity!\nDecember 2023: I attended the Complex Networks Winter Workshop (CNWW, pronounced “canoe”) in Quebec City, QC!\nNovember 2023: XGI-DATA is relaunched on Zenodo with twice as many datasets and now has a corresponding table of network statistics!\nOctober 2023: I co-hosted Yu Tian at UVM and had the opportunity to chat science!\nSeptember 2023: My work with Juan G. Restrepo titled “Opinion disparity in hypergraphs with community structure” is now out in Physical Review E!\nSeptember 2023: I gave a talk on “Limitations and opportunities from simple higher-order structural and contagion models” at the Vermont-KIAS Workshop in Burlington, VT.\nAugust 2023: New preprint titled “The simpliciality of higher-order networks” with Nicole Eikmeier and Jean-Gabriel Young is now posted!\nAugust 2023: I organized the Contagion on Complex Social Systems (CCSS) workshop in Burlington, VT. See the group photo.\nJuly 2023: I presented “XGI: A Python package for higher-order interaction networks” and Nicole Eikmeier presented “The simpliciality of empirical datasets” at NetSci 2023 in Vienna!\nJune 2023: XGI now supports directed hypergraphs!\nJune 2023: I attended the Mathematics Research Communities Workshop on Complex Social Systems. A photo of me presenting our project to the rest of the workshop.\nMay 2023: “XGI: A Python package for higher-order interaction networks” is now published in the Journal of Open Source Software!\nMay 2023: I was an invited speaker at the Workshop on Modelling and Mining Complex Networks as Hypergraphs.\nMay 2023: A new preprint with Ilya Amburg, Mirah Shi, and Sinan G. Aksoy entitled “Filtering higher-order datasets” is now on arXiv!\nMarch 2023: I participated in the Postdocs in Complexity Conference X.\nFebruary 2023: Joint work with Juan G. Restrepo, Polarization in hypergraphs with community structure is on ArXiv! A quick summary is here.\nJanuary 2023: Joint work with jimi adams on the limitations of using uniplex data representations for modeling multiplex contagion is published in PLoS ONE!\nJanuary 2023: I gave a talk at the Network Science Institute at Northeastern.\nDecember 2022: XGI is now a NumFOCUS Affiliated Project!\nNovember 2022: I am now on Mastodon! My username/instance is nwlandry@mathstodon.xyz.\nOctober 2022: I gave a demo of XGI and presented in-progress work on the polarizability of hypergraphs with community structure at CCS 2022 in Palma, Spain.\nOctober 2022: I gave an invited talk on the polarizability of hypergraphs with community structure at the AMS Eastern Sectional Meeting in Amherst, MA.\nAugust 2022: Juan G. Restrepo and I organized and chaired the Contagion on Complex Social Systems workshop in Boulder, CO! Photo\nJuly 2022: I gave a demo of XGI and presented in-progress work on polarization of hypergraphs with community structure at NetSci 2022.\nJuly 2022: I participated in a hackathon in Portland, ME hosted by NetSci at Northeastern.\nJune 2022: I started as a postdoctoral research associate at the University of Vermont! Picture of my first day\nMay 2022: Joint work with Juan G. Restrepo, Hypergraph assortativity: a dynamical systems perspective is published in Chaos as part of the Dynamics on Networks with Higher-Order Interactions special issue.\nMay 2022: Joint work with jimi adams on the limitations of using uniplex data representations for modeling multiplex contagion is now available on the ArXiv.\nMarch 2022: I gave a talk at NERCCS 2022 on how community structure in hypergraphs can lead to polarization and won Best Oral Presentation.\nMarch 2022: I defended my dissertation and am now a Doctor of Applied Mathematics!\nFebruary 2022: I performed in a concert as a member of a 5-piano ensemble!\nFebruary 2022: I accepted a postdoctoral position at the University of Vermont, working with the Complex Systems Center and the TGIR Center under Jean-Gabriel Young and Laurent Hébert-Dufresne!\nJanuary 2022: I presented a poster at Dynamics Days on how community structure in hypergraphs can lead to polarization!\nDecember 2021: I gave a talk at the Canadian Mathematics Society Winter Meeting on hypergraph assortativity!\nDecember 2021: My article was published in Physical Review E!\nNovember 2021: I gave a talk at the Conference on Complex Networks and their Applications on hypergraph assortativity!\nNovember 2021: Leo Torres and I released version 0.1 of XGI, a Python package for representing and analyzing complex systems with higher-order interactions.\nSeptember 2021: Joint work with Juan G. Restrepo was posted on ArXiv.\nAugust 2021: I became a PhD candidate in Applied Mathematics after passing my comprehensive exam.\nJuly 2021: I gave a talk at Networks 2021 on joint work with jimi adams.\nJune 2021: I gave a talk at TopoNets 2021 (a satellite conference of Networks 2021) on how community structure in hypergraphs can allow polarization to occur.\nJune 2021: Sole-authored work was posted on ArXiv.\nMay 2021: I gave a talk at the SIAM Dynamical Systems Conference on joint work with Juan Restrepo.\nMay 2021: I am working as a PhD intern at Pacific Northwest National Laboratory."
   },
   {
-    "objectID": "pages/coauthors.html",
-    "href": "pages/coauthors.html",
-    "title": "Coauthors",
+    "objectID": "blog/posts/2024-02-16_perspectives/index.html",
+    "href": "blog/posts/2024-02-16_perspectives/index.html",
+    "title": "Some perspectives on higher-order networks",
     "section": "",
-    "text": "Science is very rarely done alone and the work I have done is no exception. I have had the pleasure of working with many capable and generous researchers and I would be remiss to not acknowledge them."
+    "text": "Over the past 3ish months, I have, in collaboration with some awesome coauthors, published two papers that express some of my thoughts and ideas surrounding the potential of higher-order networks and the limitations of current modeling practices.\nOne is titled “Filtering higher-order datasets” and explores the fact that hypergraphs intrinsically encode interactions at different scales and can be used to tease out scale-dependent connection patterns that typically get aggregated out.\nThe other is titled “The simpliciality of higher-order networks” and was a product of my curiosity on exactly how simplicial datasets were and whether it was possible to quantify that in a meaningful way.\nSome things I found along the way: higher-order networks—especially empirical ones—contain beautiful structure that not only allows us to ask the same questions as for pairwise networks (What are structurally/dynamically important nodes? Can we partition the network into communities? What is the global structure of a network?) but different ones as well.\nFor many studies — my own included — “higher-order” networks mean interactions of sizes two and three. Of course, in many empirical datasets, interactions are of a wide range of sizes. As one includes larger and larger interactions, how does that change the structure of a dataset. I think this is an important question and one that I hope to keep digging into.\nThe other thing that kind of bothered me is that in higher-order network science, there are typically two schools of thought: simplicial complex/computational topology folks and data science hypergraph folks. (This is a parody; the reality of the situation is far more nuanced than this). I hope to try and continue bridging the gap between the hypergraph and simplicial complex worlds and perspectives.\nA collaborator once told me that higher-order networks are interesting because, in contrast to pairwise networks, edges have size, they can overlap, and they can include one another."
   },
   {
-    "objectID": "pages/coauthors.html#current-collaborators",
-    "href": "pages/coauthors.html#current-collaborators",
-    "title": "Coauthors",
-    "section": "Current collaborators",
-    "text": "Current collaborators\n\nNicholas Landry\nBill Kay\nJessalyn Bolkema"
-  },
-  {
-    "objectID": "pages/coauthors.html#past-collaborators",
-    "href": "pages/coauthors.html#past-collaborators",
-    "title": "Coauthors",
-    "section": "Past collaborators",
-    "text": "Past collaborators\n\nFilippo Radicchi\nSiddharth Patwardhan\nMinsuk Kim\nJack Yeung\nBill Kay\nJessalyn Bolkema\nOliver Alvarado Rodriguez\nIlya Amburg\nThomas Grubb\nFangfei Lin\nSepideh Maleki\nPhil Chodrow"
-  },
-  {
-    "objectID": "pages/research/projects.html",
-    "href": "pages/research/projects.html",
-    "title": "Research Projects",
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
     "section": "",
-    "text": "Here you can find brief descriptions and references for the various research projects I have been/am currently a part of."
+    "text": "Some perspectives on higher-order networks\n\n\n\n\n\n\n\n\nFeb 16, 2024\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "pages/research/projects.html#rankings-in-multi-body-competitions",
-    "href": "pages/research/projects.html#rankings-in-multi-body-competitions",
-    "title": "Research Projects",
-    "section": "Rankings in multi-body competitions",
-    "text": "Rankings in multi-body competitions\n\nThe 20th century saw dramatic strides in social choice theory and the problem of rankings, i.e., of computing some coherent ranking on a set of alternatives given a collection of individual preferences that may, in the aggregate view, conflict with each other. One model tackling this ranking computation is the Plackett-Luce model, an extension of the famous Bradley-Terry model into preferences among more than two alternatives at a time. We extend recent work on efficiently calculating rankings in the Bradley-Terry model to the Plackett-Luce model, thus allowing scalable ranking computations when preferences are made among an arbitrary number of alternatives.\nReferences:\n\nEfficient inference of rankings from multibody competitions"
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Daniel Kaiser",
+    "section": "",
+    "text": "I am a Post-Doctoral researcher working with Dr. Nicholas Landry at the University of Virginia’s Biology Department.\nMy current research interests revolve around understanding multi-body competition complexity and higher-order signatures of social contagion; you can read more about my work on my “Projects” or “Publications” pages.\nI am passionate about teaching and mentoring as well; you can find a list of courses I am currently teaching and have taught in the past on my “Teaching” page, as well as a list of students I have mentored in research on my “Mentoring”.\nFeel free to reach out with any questions or just to chat! Below you can find links to my relevant contacts and profiles.\n\n\n\n\n\n\n\n     Email\n\n\n     Scholar\n\n\n     Bluesky\n\n\n     Github\n\n\n     ORCID\n\n\n     LinkedIn\n\n\n     ResearchGate"
   },
   {
-    "objectID": "pages/research/projects.html#community-detection-in-hypergraphs",
-    "href": "pages/research/projects.html#community-detection-in-hypergraphs",
-    "title": "Research Projects",
-    "section": "Community detection in hypergraphs",
-    "text": "Community detection in hypergraphs\n\nCommunity detection in graphs is known to be related to a graph compression problem such as described by Rosvall and Bergstrom in their paper “An information-theoretic framework for resolving community structure in complex networks.” We extend their framework to the hypergraph setting, so that we can partition the nodes of a hypergraph into communities such that the community structure is maximally informative of the underlying hypergraph structure.\nReferences:\n\nCommunity detection in hypergraphs via mutual information maximization"
+    "objectID": "pages/about/about.html",
+    "href": "pages/about/about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Hello! My name is Daniel Kaiser and I am a post-doctoral researcher at the University of Virginia. I completed my Ph.D. in network science at the University of Indiana in 2025; for a complete history, see my CV."
   },
   {
-    "objectID": "pages/research/projects.html#multiplex-reconstruction",
-    "href": "pages/research/projects.html#multiplex-reconstruction",
-    "title": "Research Projects",
-    "section": "Multiplex reconstruction",
-    "text": "Multiplex reconstruction\n\nMultiplex networks extend classical network theory by allowing for the same set of entities to interact in a variety of ways. Observing multiplex structures directly is not always an easy task, however, and is prone to a variety of errors. One such observation error that does not have an analogy in classical network theory is a failure to observe the type of interaction, merely its existence in some layer. We develop a framework to infer the most likely multiplex structure given some partial observations of the full multiplex structure and observation of the aggregate topology.\nReferences:\n\nReconstructing multiplex networks via graph embeddings\nMultiplex reconstruction with partial information"
+    "objectID": "pages/about/about.html#as-a-scientist",
+    "href": "pages/about/about.html#as-a-scientist",
+    "title": "About Me",
+    "section": "…as a scientist",
+    "text": "…as a scientist\nThe sort of projects I work on and the things I think about are summarized nicely on my “Projects” page.\nThere is, of course, more to “doing science” than research alone. In university labs alone there are expectations to spend time on administrative tasks, teaching, and a myriad of other tasks generally considered “service.” While I put in my time teaching, managing administrative events, reviewing other’s work, I find I have a real passion for mentoring. It is well-known that a supportive mentor can provide a radically different experience for a mentee than a non-supportive one, even if they are less “famous” in their field. With an ever increasing amount of people pursuing doctorates but stagnating university positions, advisors in academic positions are often too busy fighting to stay afloat in academia’s competitive on market to spend quality time mentoring the next generation of scientists. While I don’t pretend to be immune from “being too busy,” I devote time to mentor a variety of undergraduate students in research and computational sciences. You can find a list of my past and present mentees on my “Mentoring” page."
   },
   {
-    "objectID": "pages/resources/resources.html",
-    "href": "pages/resources/resources.html",
+    "objectID": "pages/about/about.html#outside-of-science",
+    "href": "pages/about/about.html#outside-of-science",
+    "title": "About Me",
+    "section": "…outside of science",
+    "text": "…outside of science\nOf course, while I am passionate about my scientific work I do have a personality beyond research! When I’m not in the lab, I enjoy exploring local parks and forests, playing video games, leather-craft and some electronics tinkering, and hanging out with my #1 coauthors, Salem and Ghost, my cats.\nI am also an avid believer in the role of scientists in society extending beyond research. Scientists are citizens of the society in which they live and work and, while the research they produce is valuable, they have a responsibility to engage socially as well. The image of a scientist as an aloft, pretentious entity separate from the rest of humanity, sitting in their ivory tower may seem humurous and out-dated to those of us working in contemporary research labs, but for many people this is the primary image they have of a scientist."
+  },
+  {
+    "objectID": "pages/other/faqs.html",
+    "href": "pages/other/faqs.html",
+    "title": "Frequently Asked Questions",
+    "section": "",
+    "text": "Under construction\n\n\n\nI have a few tidbits from questions I have been asked over the years; I am working on compiling and distilling those historical FAQs, and will add new ones as they appear."
+  },
+  {
+    "objectID": "pages/other/resources.html",
+    "href": "pages/other/resources.html",
     "title": "Resources",
     "section": "",
-    "text": "Warning\n\n\n\nPage under construction. For now, see Dr. Phil Chodrow’s website for a similarly inspired Resources page (and the inspiration for my own intended page).\nConducting scientific research is a difficult endeavour in any field or time. Computational sciences in the modern era are no different; between mathematical skills and tools and software requirements and changing capabilities, it is no easy task to complete scientific computations at all, much less to do so efficiently.\nI have compiled several resources to help me engage in computational science, from books and articles to packages and heuristics, I have found wisdom from others to aide nearly all aspects of my work. Some of these resources I have created myself but most I have compiled from others selflish open publication.\nBelow are some of the resources I have used/created and would recommend. Most should be future-proof indefinitely or for at least many years, but I cannot guarantee any that are not my own creation are up-to-date with modern computational systems. I would be happy to help troubleshoot any problems you may encounter.\nI have categorized the resources by topic they address, given as headers on this page. Note that some resources appear under many headers."
+    "text": "Coming soon!\n\n\n\nI’m working on this page and targeting an upload end of 2026; stay tuned!"
   },
   {
-    "objectID": "pages/resources/resources.html#note-taking-presenting-research",
-    "href": "pages/resources/resources.html#note-taking-presenting-research",
-    "title": "Resources",
-    "section": "Note-taking & presenting research",
-    "text": "Note-taking & presenting research"
-  },
-  {
-    "objectID": "pages/resources/resources.html#reproducibility",
-    "href": "pages/resources/resources.html#reproducibility",
-    "title": "Resources",
-    "section": "Reproducibility",
-    "text": "Reproducibility"
-  },
-  {
-    "objectID": "pages/resources/resources.html#mathematics",
-    "href": "pages/resources/resources.html#mathematics",
-    "title": "Resources",
-    "section": "Mathematics",
-    "text": "Mathematics"
-  },
-  {
-    "objectID": "pages/resources/resources.html#scientific-programming",
-    "href": "pages/resources/resources.html#scientific-programming",
-    "title": "Resources",
-    "section": "Scientific programming",
-    "text": "Scientific programming"
-  },
-  {
-    "objectID": "pages/salem.html#doing-some-inference-calculations",
-    "href": "pages/salem.html#doing-some-inference-calculations",
-    "title": "A Cute Lil’ Guy",
-    "section": "Doing some inference calculations",
-    "text": "Doing some inference calculations"
-  },
-  {
-    "objectID": "pages/salem.html#walking-a-mile-in-my-slippers",
-    "href": "pages/salem.html#walking-a-mile-in-my-slippers",
-    "title": "A Cute Lil’ Guy",
-    "section": "Walking a mile in my slippers",
-    "text": "Walking a mile in my slippers"
-  },
-  {
-    "objectID": "pages/salem.html#upset-i-woke-him-up",
-    "href": "pages/salem.html#upset-i-woke-him-up",
-    "title": "A Cute Lil’ Guy",
-    "section": "Upset I woke him up",
-    "text": "Upset I woke him up"
-  },
-  {
-    "objectID": "pages/salem.html#sharing-coffee-in-his-tree-cape",
-    "href": "pages/salem.html#sharing-coffee-in-his-tree-cape",
-    "title": "A Cute Lil’ Guy",
-    "section": "Sharing coffee in his tree cape",
-    "text": "Sharing coffee in his tree cape"
-  },
-  {
-    "objectID": "pages/salem.html#showing-off-his-hunting-prowess",
-    "href": "pages/salem.html#showing-off-his-hunting-prowess",
-    "title": "A Cute Lil’ Guy",
-    "section": "Showing off his hunting prowess",
-    "text": "Showing off his hunting prowess"
-  },
-  {
-    "objectID": "pages/salem.html#resting-and-putting-a-crick-in-his-neck",
-    "href": "pages/salem.html#resting-and-putting-a-crick-in-his-neck",
-    "title": "A Cute Lil’ Guy",
-    "section": "Resting and putting a crick in his neck",
-    "text": "Resting and putting a crick in his neck"
-  },
-  {
-    "objectID": "pages/teaching/teaching.html",
-    "href": "pages/teaching/teaching.html",
-    "title": "Teaching",
+    "objectID": "pages/research/publications.html",
+    "href": "pages/research/publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "I do not currently teach any courses.\nBelow is a record of past courses I have taught.\n\n\n\nMathematical Foundations of Informatics (I201) - Fall 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Summer 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Summer 2022 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2022\nInformation Infrastructure II (I211) - Fall 2021\nMathematical Foundations of Informatics (I201) - Summer 2021 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2021\nUsable Privacy and Security (I590) - Spring 2021\nLegal and Social Informatics of Security (I330) - Fall 2020\nPerformance Analytics (I369) - Spring 2020\nLegal and Social Informatics of Security (I330) - Fall 2019"
+    "text": "Here you can find a complete list of my publications, sorted in descending order by publication year. For a grouping by research topic, see my “Projects” page.\nMy list of publications is also on Google Scholar.\nPublished\nIf the article is not open access, then I have only linked the preprint pdf here. The preprints are updated with revisions, however, so the only thing you are missing is the journal page formatting!\n\nJack Yeung, Daniel Kaiser, and Filippo Radicchi, \"Efficient inference of rankings from multibody comparisons\", Physical Review E (2025).\n        \n        PDF\n     \n        \n        Code\n     \n        \n        Published\n    \nJuergen, Daniel Kaiser, Oliver, Ilya, Jessalyn, Thomas, Fangfei, Sepideh, Phil, and Bill, \"Community detection in hypergraphs via mutual information maximization\", Scientific reports (2024).\n        \n        PDF\n     \n        \n        Published\n    \nDaniel Kaiser, Siddharth Patwardhan, Minsuk Kim, and Filippo Radicchi, \"Reconstruction of multiplex networks via graph embeddings\", Physical Review E (2024).\n        \n        PDF\n     \n        \n        Code\n     \n        \n        Published\n    \nDaniel Kaiser, Siddharth Patwardhan, and Filippo Radicchi, \"Reconstruction of multiplex networks via graph embeddings\", Physical Review E (2023).\n        \n        PDF\n     \n        \n        Code\n     \n        \n        Published\n    \n\nPreprints\n\n\nKaterina Tang, Daniel Kaiser, Will Thompson, Jean-Gabriel Young, Laurent Hébert-Dufresne, and Nicholas W. Landry, \"Emergent contagion complexity: Disentangling mechanistic complexity from correlated heterogeneity\", (2026).\n        \n        Preprint"
   },
   {
-    "objectID": "pages/teaching/teaching.html#indiana-university",
-    "href": "pages/teaching/teaching.html#indiana-university",
-    "title": "Teaching",
+    "objectID": "pages/software.html",
+    "href": "pages/software.html",
+    "title": "Software",
     "section": "",
-    "text": "Mathematical Foundations of Informatics (I201) - Fall 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Summer 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2024 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Summer 2022 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2022\nInformation Infrastructure II (I211) - Fall 2021\nMathematical Foundations of Informatics (I201) - Summer 2021 (Instructor of Record)\nMathematical Foundations of Informatics (I201) - Spring 2021\nUsable Privacy and Security (I590) - Spring 2021\nLegal and Social Informatics of Security (I330) - Fall 2020\nPerformance Analytics (I369) - Spring 2020\nLegal and Social Informatics of Security (I330) - Fall 2019"
+    "text": "I believe scientists have a duty to ensure their work is as reproducible as possible. For contemporary computational sciences, this includes transparency of computational tools and software as well as theory and data! As such, where possible, each of my publications come with links to relevant source code. These are included with the paper listings on my “Publications” page and in “Research Repositories” below.\nFurthermore, I enjoy contributing to open source software intended to further other’s scientific practices as well. In “Package contributions” I have listed the open-source software packages to which I have contributed. Additionally, you can find any gists I created to be shared in “Custom gists”."
   },
   {
-    "objectID": "pages/teaching/teaching.html#university-of-michigan",
-    "href": "pages/teaching/teaching.html#university-of-michigan",
-    "title": "Teaching",
-    "section": "University of Michigan",
-    "text": "University of Michigan\n\nIntroduction to Differential Geometry (MATH 433) - Winter 2017 (Guest Lecturer)"
+    "objectID": "pages/software.html#efficient-inference-of-rankings-from-multi-body-comparisons",
+    "href": "pages/software.html#efficient-inference-of-rankings-from-multi-body-comparisons",
+    "title": "Software",
+    "section": "Efficient inference of rankings from multi-body comparisons",
+    "text": "Efficient inference of rankings from multi-body comparisons\nComputing rankings in multi-body competitions via the Plackett-Luce model is a straight-forward but non-trivial task. The fastest solutions to date are based in iterative solutions to a given system of equations. We develop a faster iteration schema and an efficient C implementation to compute these rankings from competition outcome data.\n  Github"
   },
   {
-    "objectID": "pages/teaching/teaching.html#indiana-university-1",
-    "href": "pages/teaching/teaching.html#indiana-university-1",
-    "title": "Teaching",
-    "section": "Indiana University",
-    "text": "Indiana University\n\nLuddy Pre-College Science and Technology Program - Summer 2024\nLuddy Pre-College Science and Technology Program - Summer 2023\nLuddy Pre-College Science and Technology Program - Summer 2022"
+    "objectID": "pages/software.html#xgi",
+    "href": "pages/software.html#xgi",
+    "title": "Software",
+    "section": "XGI",
+    "text": "XGI\nI first contributed to XGI in the Spring of 2025 (fixing a bug that tormented my dissertation! Agh!), and contributions since include:\n\nBug fixes in v0.9.5\nDocumentation updates in v0.10.x, v.1.0.0\nPull request reviews in v0.10.x, v1.0.0\nCore developer team member\n\n   Github    Package     ReadTheDocs"
   },
   {
-    "objectID": "pages/teaching/teaching.html#university-of-michigan-1",
-    "href": "pages/teaching/teaching.html#university-of-michigan-1",
-    "title": "Teaching",
-    "section": "University of Michigan",
-    "text": "University of Michigan\n\nMichigan Math and Science Scholars Program (Mathematics and Art section) - Summer 2025"
+    "objectID": "pages/software.html#fix-jsonl",
+    "href": "pages/software.html#fix-jsonl",
+    "title": "Software",
+    "section": "Fix jsonl",
+    "text": "Fix jsonl\nJulia script to take a directory of .jsonl files without newline characters and add the missing newlines.\n\n\n\n\n\n\nCode"
+  },
+  {
+    "objectID": "pages/teaching/mentoring.html",
+    "href": "pages/teaching/mentoring.html",
+    "title": "Mentoring",
+    "section": "",
+    "text": "Spoon feeding, in the long run, teaches us nothing but the shape of the spoon.\n\n\n\nE. M. Forster"
+  },
+  {
+    "objectID": "pages/teaching/mentoring.html#current-mentees",
+    "href": "pages/teaching/mentoring.html#current-mentees",
+    "title": "Mentoring",
+    "section": "Current mentees",
+    "text": "Current mentees\n\nTyler Long - UVA Data Science\nRudra Davé - UVA Biology\nClairice Lou - UVA Data Science\nDaniel Gao - UVA Computer Science"
+  },
+  {
+    "objectID": "pages/teaching/mentoring.html#former-mentees",
+    "href": "pages/teaching/mentoring.html#former-mentees",
+    "title": "Mentoring",
+    "section": "Former mentees",
+    "text": "Former mentees\n\nAidan Schaar, University of Virginia (2025-2026)\nBrian Cabral, Indiana University (2024-2025)\nJaden Grossbaum, Indiana University (2024-2025)\nJack Yeung, Indiana University (2022-2025)\nAJ Slowey, Indiana University (2022-2024)\nMatei Cloteaux, Indiana University (2022)\nWilliam Cesaretti, Indiana University (2022)\nEmma Delph, Indiana University (2021)\nCass Kestle, Indiana University (2021)\nDavid Majercak, Indiana University (2021)\nJason Esquivel, Indiana University (2020)\nJesse Greenspun, Indiana University (2020)"
   }
 ]

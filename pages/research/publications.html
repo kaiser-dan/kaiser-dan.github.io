@@ -29,7 +29,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<link href="../../assets/images/uva.ico" rel="icon">
+<link href="../../assets/icons/uva.ico" rel="icon">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
@@ -39,7 +39,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-325a2bc96a4544571ee699c301116452.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-b642fea6c6f21397dfed77ffd2841306.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -69,7 +69,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-<script src="https://d3js.org/d3.v7.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" integrity="sha512-c3Nl8+7g4LMSTdrm621y7kf9v3SDPnhxLNhcjFJbKECVnmZHTdo+IRO05sNLTH/D3vA6u1X32ehoLC7WFVdheg==" crossorigin="anonymous"></script>
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
@@ -102,6 +102,25 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="../../pages/about/about.html">
+ <span class="dropdown-text">Me</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../pages/about/coauthors.html">
+ <span class="dropdown-text">My co-authors</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://www.eebvirginia.org/">
+ <span class="dropdown-text">My department</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Research</span>
     </a>
@@ -117,58 +136,51 @@ ul.task-list li input[type="checkbox"] {
     </ul>
   </li>
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching--mentoring" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Teaching &amp; mentoring</span>
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Teaching</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching--mentoring">    
-        <li>
-    <a class="dropdown-item" href="../../pages/teaching/teaching.html">
- <span class="dropdown-text">Teaching</span></a>
-  </li>  
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching">    
         <li>
     <a class="dropdown-item" href="../../pages/teaching/mentoring.html">
  <span class="dropdown-text">Mentoring</span></a>
   </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Resources</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">    
         <li>
-    <a class="dropdown-item" href="../../pages/resources/resources.html">
- <span class="dropdown-text">Resources</span></a>
+    <a class="dropdown-item" href="../../pages/teaching/courses.html">
+ <span class="dropdown-text">Courses and lectures</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../../pages/resources/software.html">
- <span class="dropdown-text">Software</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">About</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
-        <li>
-    <a class="dropdown-item" href="../../pages/aboutme.html">
- <span class="dropdown-text">Myself</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../../pages/coauthors.html">
- <span class="dropdown-text">Co-authors</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://www.eebvirginia.org/">
- <span class="dropdown-text">Department</span></a>
+    <a class="dropdown-item" href="../../pages/teaching/workshops.html">
+ <span class="dropdown-text">Workshops and outreach</span></a>
   </li>  
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="../../assets/docs/CV_Kaiser_Daniel.pdf"> 
+    <a class="nav-link" href="../../pages/software.html"> 
+<span class="menu-text">Software</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../assets/docs/CV_Kaiser-Daniel.pdf"> 
 <span class="menu-text">CV</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-other" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Other</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-other">    
+        <li>
+    <a class="dropdown-item" href="../../pages/other/faqs.html">
+ <span class="dropdown-text">FAQs</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../pages/other/resources.html">
+ <span class="dropdown-text">Resources</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../pages/other/gallery.html">
+ <span class="dropdown-text">Cat pictures</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -213,14 +225,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Here you can find a complete list of my publications, sorted in descending order by publication year. For a grouping by research topic, see my <a href="../../pages/research/projects.html">“Projects”</a> page.</p>
+<p><em>My list of publications is also on <a href="https://scholar.google.com/citations?user=JllmzbkAAAAJ">Google Scholar</a>.</em></p>
 <h2 id="published" class="anchored">Published</h2>
+<p>If the article is not open access, then I have only linked the preprint pdf here. The preprints are updated with revisions, however, so the only thing you are missing is the journal page formatting!</p>
 <div id="published" class="cell" data-execution_count="2">
-<ul class="list-group list-group-flush"><li class="list-group-item border-0">Jack Yeung, Daniel Kaiser, and Filippo Radicchi, "Efficient inference of rankings from multibody comparisons", <em>Physical Review E</em> (2025).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/yeung-et-al_efficient-ranking_2025.pdf" target="_blank" rel="noopener noreferrer">
+<ul class="list-group list-group-flush"><li class="list-group-item border-0">Jack Yeung, <strong>Daniel Kaiser</strong>, and Filippo Radicchi, "Efficient inference of rankings from multibody comparisons", <em>Physical Review E</em> (2025).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/yeung_rankings_2025.pdf" target="_blank" rel="noopener noreferrer">
         <i class="bi bi-file-earmark-pdf" role="img" aria-label="PDF"></i>
         PDF
-    </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://arxiv.org/abs/2501.16565" target="_blank" rel="noopener noreferrer">
-        <i class="ai ai-arxiv" role="img" aria-label="Preprint"></i>
-        Preprint
     </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://github.com/jackyeung99/proj_higher-order-ranking" target="_blank" rel="noopener noreferrer">
         <i class="bi bi-github" role="img" aria-label="Code"></i>
         Code
@@ -228,35 +239,26 @@ ul.task-list li input[type="checkbox"] {
         <i class="ai ai-archive" role="img" aria-label="Published"></i>
         Published
     </a></li></ul>
-<ul class="list-group list-group-flush"><li class="list-group-item border-0">Daniel Kaiser, Siddharth Patwardhan, Minsuk Kim, and Filippo Radicchi, "Reconstruction of multiplex networks via graph embeddings", <em>Physical Review E</em> (2024).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/kaiser-et-al_multiplex-reconstruction_2024.pdf" target="_blank" rel="noopener noreferrer">
+<ul class="list-group list-group-flush"><li class="list-group-item border-0">Juergen, <strong>Daniel Kaiser</strong>, Oliver, Ilya, Jessalyn, Thomas, Fangfei, Sepideh, Phil, and Bill, "Community detection in hypergraphs via mutual information maximization", <em>Scientific reports</em> (2024).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/kritschgau_communities_2024.pdf" target="_blank" rel="noopener noreferrer">
         <i class="bi bi-file-earmark-pdf" role="img" aria-label="PDF"></i>
         PDF
-    </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://arxiv.org/abs/2310.12730" target="_blank" rel="noopener noreferrer">
-        <i class="ai ai-arxiv" role="img" aria-label="Preprint"></i>
-        Preprint
+    </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://doi.org/10.1038/s41598-024-55934-5" target="_blank" rel="noopener noreferrer">
+        <i class="ai ai-archive" role="img" aria-label="Published"></i>
+        Published
+    </a></li>
+<li class="list-group-item border-0"><strong>Daniel Kaiser</strong>, Siddharth Patwardhan, Minsuk Kim, and Filippo Radicchi, "Reconstruction of multiplex networks via graph embeddings", <em>Physical Review E</em> (2024).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/kaiser_mrp_embeddings_2024.pdf" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-file-earmark-pdf" role="img" aria-label="PDF"></i>
+        PDF
     </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://github.com/kaiser-dan/proj_naive-embedded-reconstruction" target="_blank" rel="noopener noreferrer">
         <i class="bi bi-github" role="img" aria-label="Code"></i>
         Code
     </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://doi.org/10.1103/PhysRevE.109.024313" target="_blank" rel="noopener noreferrer">
         <i class="ai ai-archive" role="img" aria-label="Published"></i>
         Published
-    </a></li>
-<li class="list-group-item border-0">Juergen Kritschgau, Daniel Kaiser, Oliver Alvarado Rodriguez, Ilya Amburg, Jessalyn Bolkema, Thomas Grubb, Fangfei Lin, Sepideh Maleki, Phil Chodrow, and Bill Kay, "Community detection in hypergraphs via mutual information maximization", <em>Nature: Scientific Reports</em> (2024).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/kritschgau-et-al_commdetect-hypergraphs_2024.pdf" target="_blank" rel="noopener noreferrer">
-        <i class="bi bi-file-earmark-pdf" role="img" aria-label="PDF"></i>
-        PDF
-    </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://arxiv.org/abs/2308.04537" target="_blank" rel="noopener noreferrer">
-        <i class="ai ai-arxiv" role="img" aria-label="Preprint"></i>
-        Preprint
-    </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://doi.org/10.1038/s41598-024-55934-5" target="_blank" rel="noopener noreferrer">
-        <i class="ai ai-archive" role="img" aria-label="Published"></i>
-        Published
     </a></li></ul>
-<ul class="list-group list-group-flush"><li class="list-group-item border-0">Daniel Kaiser, Siddharth Patwardhan, and Filippo Radicchi, "Multiplex reconstruction with partial information", <em>Physical Review E</em> (2023).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/kaiser-et-al_multiplex-reconstruction_2023.pdf" target="_blank" rel="noopener noreferrer">
+<ul class="list-group list-group-flush"><li class="list-group-item border-0"><strong>Daniel Kaiser</strong>, Siddharth Patwardhan, and Filippo Radicchi, "Reconstruction of multiplex networks via graph embeddings", <em>Physical Review E</em> (2023).<br><a class="btn btn-outline-dark btn-sm" ,="" href="../../assets/docs/publications/kaiser_mrp_2023.pdf" target="_blank" rel="noopener noreferrer">
         <i class="bi bi-file-earmark-pdf" role="img" aria-label="PDF"></i>
         PDF
-    </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://arxiv.org/abs/2206.07529" target="_blank" rel="noopener noreferrer">
-        <i class="ai ai-arxiv" role="img" aria-label="Preprint"></i>
-        Preprint
     </a> <a class="btn btn-outline-dark btn-sm" ,="" href="https://github.com/kaiser-dan/parametric-dyadic-multiplex-reconstruction" target="_blank" rel="noopener noreferrer">
         <i class="bi bi-github" role="img" aria-label="Code"></i>
         Code
@@ -266,12 +268,16 @@ ul.task-list li input[type="checkbox"] {
     </a></li></ul>
 </div>
 <h2 id="preprints" class="anchored">Preprints</h2>
-<div id="3e9298c0" class="cell" data-execution_count="3">
+<div id="0f0cb514" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display">
-Currently no unpublished work.
+<ul class="list-group list-group-flush"><li class="list-group-item border-0">Katerina Tang, <strong>Daniel Kaiser</strong>, Will Thompson, Jean-Gabriel Young, Laurent Hébert-Dufresne, and Nicholas W. Landry, "Emergent contagion complexity: Disentangling mechanistic complexity from correlated heterogeneity", (2026).<br><a class="btn btn-outline-dark btn-sm" ,="" href="https://arxiv.org/abs/2607.25139" target="_blank" rel="noopener noreferrer">
+        <i class="ai ai-arxiv" role="img" aria-label="Preprint"></i>
+        Preprint
+    </a></li></ul>
 </div>
 </div>
-<!-- ```{python}
+<!-- ## Theses
+
 #| label: "theses"
 #| id: "theses"
 #| output: asis
@@ -356,7 +362,7 @@ for year in sorted(pub_strs["theses"], reverse=True):
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/kaiser-dan\.github\.io");
+        var filterRegex = new RegExp("https:\/\/kaider-dan\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -668,6 +674,38 @@ for year in sorted(pub_strs["theses"], reverse=True):
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:daniel.kaiser@virginia.edu">
+      <i class="bi bi-envelope" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/kaiser-dan">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/kaiserdaniel.bsky.social">
+      <i class="bi bi-assets/icons/bluesky.svg" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 
